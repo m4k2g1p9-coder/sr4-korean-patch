@@ -2,12 +2,14 @@
 
 Steam판 **Saints Row IV: Re-Elected**의 메뉴·UI·대사 자막을 한국어로 바꾸는 비공식 팬 패치입니다.
 
+**[⬇ 다운로드 (sr4-korean-patch-v1.0.zip)](https://github.com/m4k2g1p9-coder/sr4-korean-patch/releases/latest/download/sr4-korean-patch-v1.0.zip)**
+
 이 저장소에는 **번역문과 패치 빌더만** 들어 있습니다. 게임 데이터(폰트, 음성 등)는 들어 있지 않으며,
 설치할 때 **자신이 가진 게임 파일**을 읽어서 패치 파일을 만들어 냅니다. 정품 게임이 설치되어 있어야 합니다.
 
 ## 설치
 
-1. 이 저장소를 내려받아 압축을 풉니다. (Code → Download ZIP)
+1. 위의 다운로드 링크(또는 오른쪽 Releases)에서 zip을 받아 압축을 풉니다.
 2. 게임을 끈 상태에서 `install.bat`을 실행합니다.
 3. 몇 분 기다리면 설치가 끝납니다. 게임 폴더에 약 630MB의 파일이 추가됩니다.
 
