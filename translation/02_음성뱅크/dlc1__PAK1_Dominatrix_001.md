@@ -1,0 +1,34 @@
+# dlc1.vpp_pc / voc_PAK1_Dominatrix_media.bnk_pc · 001
+
+문자열 표는 표 이름/해시, 음성 뱅크는 팩/뱅크/미디어/화자/이벤트/변형 번호 순서다. 실제 장면의 재생 순서는 게임 상태에 따라 달라질 수 있다.
+
+| 원본 ID · 문맥 | 원문 | 한국어 | 번역 구분 |
+|---|---|---|---|
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/954E9E23/3B560AE0/AB45AEFD/0`<br>PAK1_Dominatrix · PAK1 M02 1st Node Done 01 | Your pitiful technology won't change anything. I am the goddess of this simulation! You will all grovel at my feet! | 너희의 하찮은 기술로는 아무것도 바뀌지 않아. 나는 이 시뮬레이션의 여신이다! 너희 모두 내 발밑에서 기게 될 거야! | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/23663037/3B560AE0/5BD9C42D/0`<br>PAK1_Dominatrix · PAK1 M02 2nd Node Done 01 | Stop this now and I will let you spend the rest of your lives serving me. You'll watch as I grow this world in my image! | 지금 멈추면 남은 평생 날 섬길 수 있게 해 주지. 내가 이 세상을 내 뜻대로 키워 가는 걸 지켜보게 될 거야! | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/9E489E8A/3B560AE0/28950234/0`<br>PAK1_Dominatrix · PAK1 M02 Activate 1st Node 01 | I... I feel weak. Whatever this attempt is it won't change the fate of the Saints! | 나... 힘이 빠진다. 무슨 수작인지 몰라도 세인츠의 운명은 바뀌지 않아! | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/FCC8683E/3B560AE0/DA74F864/0`<br>PAK1_Dominatrix · PAK1 M02 Activate 2nd Node 01 | Again with your futile programming. | 또 그 헛된 프로그래밍이로군. | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/AF2F961B/3B560AE0/D0FE31A9/0`<br>PAK1_Dominatrix · PAK1 M02 Activate 3rd Node 01 | Think of what we can accomplish together with you as my favored pet. End this program and take your place under me! | 네가 내 총애하는 애완동물이 되면 함께 무엇을 이룰 수 있을지 생각해 봐. 이 프로그램을 끝내고 내 아래로 들어와라! | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/88C565A6/3B560AE0/FBF8523C/0`<br>PAK1_Dominatrix · PAK1 M02 Activate 4th Node 01 | What if your naughty librarian friend is wrong? What will you do if you fail? I offer you a chance to please me! | 네 그 발칙한 사서 친구가 틀렸다면? 실패하면 어쩔 셈이지? 날 기쁘게 해 줄 기회를 주겠다! | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/8AA52BC3/3B560AE0/BA948325/0`<br>PAK1_Dominatrix · PAK1 M02 Arrive First Locale 02 | Well well, Donnie, back for a little more play time? | 이거 봐라, 도니. 조금 더 놀고 싶어서 돌아왔어? | 개별 번역 유지 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/EEBE0C80/3B560AE0/D7F84EEE/0`<br>PAK1_Dominatrix · PAK1 M02 Dom Arrives at Plant 01 | You've freed my other play things, but I see you brought me a pretty ginger in return. | 다른 장난감들을 풀어 줬구나. 그래도 대신 예쁜 빨강 머리를 데려왔네. | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/EEBE0C85/3B560AE0/D7F84EEB/0`<br>PAK1_Dominatrix · PAK1 M02 Dom Arrives at Plant 04 | We'll just see about that, won't we. | 그건 두고 보면 알겠지, 안 그래? | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/E0BC5BDE/3B560AE0/D5759F94/0`<br>PAK1_Dominatrix · PAK1 M02 Dom Spawned In 01 | I allowed you to rescue the male. These two, however, are mine. | 수컷은 구하게 내버려 뒀지. 하지만 이 둘은 내 거야. | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/D5A823A0/3B560AE0/3E3D2466/0`<br>PAK1_Dominatrix · PAK1 M02 Dominatrix Monologue 01 | What do you hope to accomplish by opposing me? I am in charge of this simulation and I am everywhere in it. You and your friends are nothing but my playthings to do with as I please. | 날 거역해서 뭘 얻겠다는 거지? 이 시뮬레이션은 내가 지배하고, 나는 이 안 어디에나 있다. 너와 네 친구들은 내 마음대로 갖고 노는 장난감일 뿐이야. | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/D5A823A3/3B560AE0/3E3D2465/0`<br>PAK1_Dominatrix · PAK1 M02 Dominatrix Monologue 02 | If you join with me you may even find you like it. After all, my best subs are always left satisfied. | 나와 함께하면 의외로 마음에 들지도 몰라. 어쨌든 내 최고의 노예들은 언제나 만족하고 떠나거든. | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/0D7255F0/3B560AE0/D49D983A/0`<br>PAK1_Dominatrix · PAK1 M02 First Fight Ending 01 | You really think two of you can stop me? | 정말 너희 둘이서 날 막을 수 있다고 생각해? | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/0D7255F2/3B560AE0/D49D9838/0`<br>PAK1_Dominatrix · PAK1 M02 First Fight Ending 03 | There's more? Well then, perhaps I should introduce myself. | 더 있어? 그렇다면 내 소개를 해야겠군. | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/23DFF118/3B560AE0/BC67A626/0`<br>PAK1_Dominatrix · PAK1 M02 First Fight Taunting 02 | Ha ha ha... You of all people should know I don't take commands. I give them. | 하하하... 누구보다 너라면 알 텐데. 난 명령을 받지 않아. 내리지. | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/23284526/3B560AE0/4A263B84/0`<br>PAK1_Dominatrix · PAK1 M02 Park Fight Taunts 01 | You and your Saints are weak. | 너도, 네 세인츠도 나약해. | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/23284525/3B560AE0/4A263B87/0`<br>PAK1_Dominatrix · PAK1 M02 Park Fight Taunts 02 | You all need to be punished. | 너희 모두 벌을 받아야 해. | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/23284524/3B560AE0/4A263B86/0`<br>PAK1_Dominatrix · PAK1 M02 Park Fight Taunts 03 | You will serve my every need. | 넌 내 모든 욕구를 채워 주게 될 거야. | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/5BE174B7/3B560AE0/BABA7035/0`<br>PAK1_Dominatrix · PAK1 M02 Pierce Dom Arrives 01 | Leave my new pet alone. | 내 새 애완동물한테서 떨어져. | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/A22C8A8C/3B560AE0/5274AFC2/0`<br>PAK1_Dominatrix · PAK1 M02 Pierce Dom Fight 2 01 | You cannot beat me without my permission. | 내 허락 없이는 날 이길 수 없어. | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/A22C8A8E/3B560AE0/5274AFC0/0`<br>PAK1_Dominatrix · PAK1 M02 Pierce Dom Fight 2 03 | And give up this fun? I don't think so. | 이 재미를 포기하라고? 어림없지. | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/7D5347C3/3B560AE0/4D9B9FB9/0`<br>PAK1_Dominatrix · PAK1 M02 Pierce Dom Fight 3 01 | All the people in this simulation are mine. You WILL bow before me! | 이 시뮬레이션의 모든 사람은 내 것이다. 넌 반드시 내 앞에 무릎 꿇게 될 거야! | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/58EE30CF/3B560AE0/77FF7575/0`<br>PAK1_Dominatrix · PAK1 M02 Pierce Dom Fight End 01 | Fine, have this pet. The other one is far more enticing. | 좋아, 이 애완동물은 가져가. 다른 쪽이 훨씬 더 탐나니까. | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/218E56CB/3B560AE0/77D090E5/0`<br>PAK1_Dominatrix · PAK1 M05 Back to Dom Fight 01 | Hehehe. I see you're back. | 후후후. 돌아왔구나. | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/218E56C9/3B560AE0/77D090E7/0`<br>PAK1_Dominatrix · PAK1 M05 Back to Dom Fight 03 | Impressive. But this battle isn't over yet. | 인상적이군. 하지만 이 싸움은 아직 끝나지 않았어. | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/FA22067A/3B560AE0/98BF9C78/0`<br>PAK1_Dominatrix · PAK1 M05 Dom False Defeat 01 | You think I'll go down that easily? HA HA HA! | 내가 그렇게 쉽게 쓰러질 줄 알았어? 하하하! | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/23D9DDF7/3B560AE0/69276FED/0`<br>PAK1_Dominatrix · PAK1 M05 Dom Taunt 01 | Bow before me, submissive! | 내 앞에 엎드려라, 복종자여! | 구어체 교정 |
+| `dlc1.vpp_pc/voc_PAK1_Dominatrix_media.bnk_pc/23D9DDF5/3B560AE0/69276FEF/0`<br>PAK1_Dominatrix · PAK1 M05 Dom Taunt 03 | You will learn. | 곧 알게 될 거야. | 구어체 교정 |

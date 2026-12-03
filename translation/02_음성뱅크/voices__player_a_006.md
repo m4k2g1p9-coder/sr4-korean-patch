@@ -1,0 +1,106 @@
+# voices.vpp_pc / voc_player_a_media.bnk_pc · 006
+
+문자열 표는 표 이름/해시, 음성 뱅크는 팩/뱅크/미디어/화자/이벤트/변형 번호 순서다. 실제 장면의 재생 순서는 게임 상태에 따라 달라질 수 있다.
+
+| 원본 ID · 문맥 | 원문 | 한국어 | 번역 구분 |
+|---|---|---|---|
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/E76B9803/A506E832/2A453B87/0`<br> · M22 2 Arrive 1st Exit 01 | I'm at the-- what the fuck? | 도착했-- 씨발, 이게 뭐야? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/E76B9803/A506E832/2A453B87/1`<br> · M22 2 Arrive 1st Exit 01 | I'm at the-- what the fuck? | 도착했-- 씨발, 이게 뭐야? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/293BAC6E/A506E832/D0206512/0`<br> · M22 2 Arrive 2nd Portal 02 · voice/764B1E21, voice/8673A79D | Think I figured that one out. | 그쯤은 나도 눈치챘거든. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/293BAC6E/A506E832/D0206512/1`<br> · M22 2 Arrive 2nd Portal 02 · voice/764B1E21, voice/8673A79D | Think I figured that one out. | 그쯤은 나도 눈치챘거든. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/3A7666EB/A506E832/1539995F/0`<br> · M22 2 Defend 1st Portal Gat 01 | Maybe it's just me, but the three of us fighting off an alien horde seems... right.  Like we started this together back in Stilwater and now we're finishing it together. | 내 기분 탓일지도 모르지만, 우리 셋이서 외계인 떼거지를 막아내는 게... 딱 어울리네. 옛날 스틸워터에서 우리끼리 같이 시작해서, 이제 끝도 같이 내는 거잖아. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/3A7666EB/A506E832/1539995F/1`<br> · M22 2 Defend 1st Portal Gat 01 | Maybe it's just me, but the three of us fighting off an alien horde seems... right.  Like we started this together back in Stilwater and now we're finishing it together. | 내 기분 탓일지도 모르지만, 우리 셋이서 외계인 떼거지를 막아내는 게... 딱 어울리네. 옛날 스틸워터에서 우리끼리 같이 시작해서, 이제 끝도 같이 내는 거잖아. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/CCB1C3AE/A506E832/497C20D2/0`<br> · M22 2 Defend 2nd Portal Shaundi 02 · voice/A11D0247 | What for? | 왜? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/CCB1C3AE/A506E832/497C20D2/1`<br> · M22 2 Defend 2nd Portal Shaundi 02 · voice/A11D0247 | What for? | 왜? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/780717A1/A506E832/B4AC7ACD/0`<br> · M22 2 Heading to 3rd Exit 01 · voice/51A52309, voice/25E29A32 | Must move faster, must move faster... | 더 빨리 움직여야 해, 더 빨리 움직여야 해... | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/780717A1/A506E832/B4AC7ACD/1`<br> · M22 2 Heading to 3rd Exit 01 · voice/51A52309, voice/25E29A32 | Must move faster, must move faster... | 더 빨리 움직여야 해, 더 빨리 움직여야 해... | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/84EE70D1/A506E832/AAA88555/0`<br> · M22 2 To 2nd Portal Gat 04 · voice/A8E06EF1, voice/086F97CA | Reassuring isn't really Kinzie's thing. | 사람 안심시키는 건 킨지 스타일이 아니지. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/84EE70D1/A506E832/AAA88555/1`<br> · M22 2 To 2nd Portal Gat 04 · voice/A8E06EF1, voice/086F97CA | Reassuring isn't really Kinzie's thing. | 사람 안심시키는 건 킨지 스타일이 아니지. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/94CCE772/A506E832/1382E426/0`<br> · M22 2 To 3rd Portal 05 | I don't know, maybe you miss that-- | 글쎄, 어쩌면 네가 그걸 그리워할지도-- | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/94CCE772/A506E832/1382E426/1`<br> · M22 2 To 3rd Portal 05 | I don't know, maybe you miss that-- | 글쎄, 어쩌면 네가 그걸 그리워할지도-- | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/1BAF0C8B/A506E832/6FCDA677/0`<br> · M22 3 Jump Out Airlock 02 · voice/EBA9F04A, voice/E5C696C2 | Is that all?  Easy enough.  You pick the others up? | 그게 다야? 식은 죽 먹기네. 다른 애들은 다 태웠어? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/1BAF0C8B/A506E832/6FCDA677/1`<br> · M22 3 Jump Out Airlock 02 · voice/EBA9F04A, voice/E5C696C2 | Is that all?  Easy enough.  You pick the others up? | 그게 다야? 식은 죽 먹기네. 다른 애들은 다 태웠어? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/F73B3934/A506E832/12C228D8/0`<br> · M22 3 See Power Armor 01 · voice/C180728F | Kinzie, you'll never believe this... | 킨지, 이거 보면 믿지도 못할걸... | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/F73B3934/A506E832/12C228D8/1`<br> · M22 3 See Power Armor 01 · voice/C180728F | Kinzie, you'll never believe this... | 킨지, 이거 보면 믿지도 못할걸... | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/F73B3936/A506E832/12C228DA/0`<br> · M22 3 See Power Armor 03 · voice/8D3D8A03 | Kinzie, it's power armor. | 킨지, 파워 아머야. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/F73B3936/A506E832/12C228DA/1`<br> · M22 3 See Power Armor 03 · voice/8D3D8A03 | Kinzie, it's power armor. | 킨지, 파워 아머야. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/6808A69F/A506E832/4A516B23/0`<br> · M22 3 Zinyak Taunt 02 | Enjoy the feeling now, cause it won't last. | 지금 그 기분 실컷 즐겨 둬, 오래 못 갈 테니까. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/6808A69F/A506E832/4A516B23/1`<br> · M22 3 Zinyak Taunt 02 | Enjoy the feeling now, cause it won't last. | 지금 그 기분 실컷 즐겨 둬, 오래 못 갈 테니까. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/939B05D6/A506E832/7A9324E2/0`<br> · M23 Set Up Final Fight 01 | Guess it won't be that easy for you, Zinyak! | 그렇게 호락호락하진 않을 거다, 지냑! | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/939B05D6/A506E832/7A9324E2/1`<br> · M23 Set Up Final Fight 01 | Guess it won't be that easy for you, Zinyak! | 그렇게 호락호락하진 않을 거다, 지냑! | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/E88A120A/A506E832/E468F4F6/0`<br> · M23 Warden Fight Begin 01 · voice/11F05270 | Guys, I could really use some help in here.  Kinzie...?  Matt...?  Keith...?  Anyone...? | 얘들아, 여기 지원 좀 절실한데. 킨지...? 맷...? 키스...? 아무도 없어...? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/E88A120A/A506E832/E468F4F6/1`<br> · M23 Warden Fight Begin 01 · voice/11F05270 | Guys, I could really use some help in here.  Kinzie...?  Matt...?  Keith...?  Anyone...? | 얘들아, 여기 지원 좀 절실한데. 킨지...? 맷...? 키스...? 아무도 없어...? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/4A4E9434/A506E832/82DCD798/0`<br> · M23 Wardens Arrive 01 · voice/E6145878, voice/1DFABA79, voice/EFAE8752, voice/2EAE7995, voice/5329C647, voice/92A47A8F, voice/D3E08C20, voice/634F49EA | Well shit... | 이런 젠장... | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/4A4E9434/A506E832/82DCD798/1`<br> · M23 Wardens Arrive 01 · voice/E6145878, voice/1DFABA79, voice/EFAE8752, voice/2EAE7995, voice/5329C647, voice/92A47A8F, voice/D3E08C20, voice/634F49EA | Well shit... | 이런 젠장... | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/9069066E/A506E832/2E8B56EA/0`<br> · M23 Zin Soldiers Arrive 02 | Can't do this on your own, huh, Zinyak? | 혼자선 못 하겠나 보지, 지냑? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/9069066E/A506E832/2E8B56EA/1`<br> · M23 Zin Soldiers Arrive 02 | Can't do this on your own, huh, Zinyak? | 혼자선 못 하겠나 보지, 지냑? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/90690668/A506E832/2E8B56EC/0`<br> · M23 Zin Soldiers Arrive 04 | They'd get over it. | 다들 금방 잊고 넘어갈 거야. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/90690668/A506E832/2E8B56EC/1`<br> · M23 Zin Soldiers Arrive 04 | They'd get over it. | 다들 금방 잊고 넘어갈 거야. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/E119AD67/A506E832/C6D4D643/0`<br> · M23 Zinyak Dying 04 | Enough talk. | 잔말은 그만해. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/E119AD67/A506E832/C6D4D643/1`<br> · M23 Zinyak Dying 04 | Enough talk. | 잔말은 그만해. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/EB26B68E/A506E832/921C471A/0`<br> · MM01 01 Drive to FF 03 · voice/D206BB31 | And changing me out of these ridiculous clothes isn't a "basic hack"? | 그리고 이 우스꽝스러운 옷부터 갈아입혀 주는 건 "기초적인 해킹"이 아니야? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/EB26B68E/A506E832/921C471A/1`<br> · MM01 01 Drive to FF 03 · voice/D206BB31 | And changing me out of these ridiculous clothes isn't a "basic hack"? | 그리고 이 우스꽝스러운 옷부터 갈아입혀 주는 건 "기초적인 해킹"이 아니야? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/9FB23857/A506E832/59E4FD63/0`<br> · MM01 01 Enter Kinzies Warehouse 01 | I think we lost them... Umm, Kinzie, all your stuff's gone. | 따돌린 것 같아... 음, 킨지, 네 물건이 싹 다 없어졌는데. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/9FB23857/A506E832/59E4FD63/1`<br> · MM01 01 Enter Kinzies Warehouse 01 | I think we lost them... Umm, Kinzie, all your stuff's gone. | 따돌린 것 같아... 음, 킨지, 네 물건이 싹 다 없어졌는데. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/9FB23853/A506E832/59E4FD67/0`<br> · MM01 01 Enter Kinzies Warehouse 05 · voice/874522C8, voice/612E9D81 | So what do we do about that? | 그래서 그건 어떻게 할 건데? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/9FB23853/A506E832/59E4FD67/1`<br> · MM01 01 Enter Kinzies Warehouse 05 · voice/874522C8, voice/612E9D81 | So what do we do about that? | 그래서 그건 어떻게 할 건데? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/28750C92/A506E832/E77DC946/0`<br> · MM01 01 Head To Flashpoint 03 | Thank you, Miss Press Secretary. | 감사합니다, 대변인 아가씨. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/28750C92/A506E832/E77DC946/1`<br> · MM01 01 Head To Flashpoint 03 | Thank you, Miss Press Secretary. | 감사합니다, 대변인 아가씨. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/B124E837/A506E832/098E078B/0`<br> · MM01 01 Head to Kinzies 01 | Ok, time to lay low for a bit. | 좋아, 잠깐 몸 좀 숨겨야겠어. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/B124E837/A506E832/098E078B/1`<br> · MM01 01 Head to Kinzies 01 | Ok, time to lay low for a bit. | 좋아, 잠깐 몸 좀 숨겨야겠어. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/B124E833/A506E832/098E078F/0`<br> · MM01 01 Head to Kinzies 05 · voice/5202955E | Um, nothing.  Nothing at all. | 어, 아무것도 아냐. 진짜 아무것도. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/B124E833/A506E832/098E078F/1`<br> · MM01 01 Head to Kinzies 05 · voice/5202955E | Um, nothing.  Nothing at all. | 어, 아무것도 아냐. 진짜 아무것도. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/F75D8040/A506E832/B9FCC854/0`<br> · MM01 01 Mission Start 01 | Whoa, head rush.  Where am I-- holy shit, look at that thing! | 워, 머리 핑 도네. 여긴 어디-- 씨발, 저거 좀 봐! | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/F75D8040/A506E832/B9FCC854/1`<br> · MM01 01 Mission Start 01 | Whoa, head rush.  Where am I-- holy shit, look at that thing! | 워, 머리 핑 도네. 여긴 어디-- 씨발, 저거 좀 봐! | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/2D909C4E/A506E832/D12F2A0A/0`<br> · MM01 01 See Hotspot 01 · voice/2FE0A3D1, voice/82590593 | What the hell is that big dome? | 저 거대한 돔은 대체 뭐야? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/2D909C4E/A506E832/D12F2A0A/1`<br> · MM01 01 See Hotspot 01 · voice/2FE0A3D1, voice/82590593 | What the hell is that big dome? | 저 거대한 돔은 대체 뭐야? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/70FB4A66/A506E832/117F83C2/0`<br> · MM01 01 Set GPS 05 · voice/F3D44359, voice/A514B7BA | Cool, can I play games on it? | 멋지네, 저걸로 게임도 할 수 있어? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/70FB4A66/A506E832/117F83C2/1`<br> · MM01 01 Set GPS 05 · voice/F3D44359, voice/A514B7BA | Cool, can I play games on it? | 멋지네, 저걸로 게임도 할 수 있어? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/B244F1C8/A506E832/9BE3DE34/0`<br> · MM01 02 2nd Drive Convo 02 · voice/B82C8B80, voice/02C58C5E | I know I'm going to regret this, but how is it amazing? | 물어보면 후회할 것 같긴 한데, 그게 왜 대단한 거야? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/B244F1C8/A506E832/9BE3DE34/1`<br> · MM01 02 2nd Drive Convo 02 · voice/B82C8B80, voice/02C58C5E | I know I'm going to regret this, but how is it amazing? | 물어보면 후회할 것 같긴 한데, 그게 왜 대단한 거야? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/E83D1824/A506E832/3A6B3B00/0`<br> · MM01 02 3rd Drive Convo 05 · voice/35FCFAB5, voice/1F740333 | To give his people a boost or something.  I don't know, you're the one who says they're "amazing". | 자기 국민들 사기 진작이라도 하려는 거겠지. 나도 몰라, 걔네가 "대단하다"고 한 건 너잖아. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/E83D1824/A506E832/3A6B3B00/1`<br> · MM01 02 3rd Drive Convo 05 · voice/35FCFAB5, voice/1F740333 | To give his people a boost or something.  I don't know, you're the one who says they're "amazing". | 자기 국민들 사기 진작이라도 하려는 거겠지. 나도 몰라, 걔네가 "대단하다"고 한 건 너잖아. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/E83D1826/A506E832/3A6B3B02/0`<br> · MM01 02 3rd Drive Convo 07 · voice/A9B2BB19 | But what about keeping us from... You know what, nevermind.  I'm just going to accept this and move on. | 그럼 우리가 못 빠져나가게 막는 건... 아니, 됐어. 그냥 그러려니 하고 넘어가야지. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/E83D1826/A506E832/3A6B3B02/1`<br> · MM01 02 3rd Drive Convo 07 · voice/A9B2BB19 | But what about keeping us from... You know what, nevermind.  I'm just going to accept this and move on. | 그럼 우리가 못 빠져나가게 막는 건... 아니, 됐어. 그냥 그러려니 하고 넘어가야지. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/33D30C03/A506E832/19A3D847/0`<br> · MM01 02 Exit Training Room 01 · voice/719EDF53 | Fun, but I want something more challenging. | 재밌긴 한데, 좀 더 빡센 걸 원해. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/33D30C03/A506E832/19A3D847/1`<br> · MM01 02 Exit Training Room 01 · voice/719EDF53 | Fun, but I want something more challenging. | 재밌긴 한데, 좀 더 빡센 걸 원해. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/21C4F3CA/A506E832/02CAFA26/0`<br> · MM01 02 Fake Sing A Long 07 · voice/551BE002, voice/DFFFDCB2 | Kinzie, that's an order from your President. | 킨지, 이건 대통령의 명령이야. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/21C4F3CA/A506E832/02CAFA26/1`<br> · MM01 02 Fake Sing A Long 07 · voice/551BE002, voice/DFFFDCB2 | Kinzie, that's an order from your President. | 킨지, 이건 대통령의 명령이야. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/09C12351/A506E832/C17E3AF5/0`<br> · MM01 02 Find 2nd Cluster 01 | Alright, got another. | 좋아, 하나 더 찾았어. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/09C12351/A506E832/C17E3AF5/1`<br> · MM01 02 Find 2nd Cluster 01 | Alright, got another. | 좋아, 하나 더 찾았어. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/57775ACE/A506E832/7D4A3D0A/0`<br> · MM01 02 Find 3rd Cluster 01 · voice/C7AD3ABF, voice/94ABA516 | So, three of these enough? | 자, 이거 세 개면 충분해? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/57775ACE/A506E832/7D4A3D0A/1`<br> · MM01 02 Find 3rd Cluster 01 · voice/C7AD3ABF, voice/94ABA516 | So, three of these enough? | 자, 이거 세 개면 충분해? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/0CD7F440/A506E832/BDD20864/0`<br> · MM01 03 1st Jump At Warden 01 · voice/06D53280, voice/D213A8FF, voice/E674E7C7, voice/6AD79CB9, voice/26186D1E | Here goes nothing... | 에라 모르겠다... | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/0CD7F440/A506E832/BDD20864/1`<br> · MM01 03 1st Jump At Warden 01 · voice/06D53280, voice/D213A8FF, voice/E674E7C7, voice/6AD79CB9, voice/26186D1E | Here goes nothing... | 에라 모르겠다... | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/5EE7B876/A506E832/6F0E7F02/0`<br> · MM01 03 Arrive At Hotspot 01 · voice/3572F08B, voice/E3D97022 | Jesus, would you look at the size of that thing? | 세상에, 저거 크기 좀 봐! | 개별 번역 유지 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/5EE7B876/A506E832/6F0E7F02/1`<br> · MM01 03 Arrive At Hotspot 01 · voice/3572F08B, voice/E3D97022 | Jesus, would you look at the size of that thing? | 세상에, 저거 크기 좀 봐! | 개별 번역 유지 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/BD2FC029/A506E832/955DF1ED/0`<br> · MM01 03 Warden Arrives 03 · voice/81F56FAE, voice/37EAC9CB | And that means what? | 그래서 그게 무슨 뜻인데? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/BD2FC029/A506E832/955DF1ED/1`<br> · MM01 03 Warden Arrives 03 · voice/81F56FAE, voice/37EAC9CB | And that means what? | 그래서 그게 무슨 뜻인데? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/BD2FC02F/A506E832/955DF1EB/0`<br> · MM01 03 Warden Arrives 05 · voice/28A828A2, voice/AB6A9A8F | Yeah, cause I want THAT inside me. | 그래, 아주 저딴 걸 내 몸 안에 넣고 싶기도 하겠다. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/BD2FC02F/A506E832/955DF1EB/1`<br> · MM01 03 Warden Arrives 05 · voice/28A828A2, voice/AB6A9A8F | Yeah, cause I want THAT inside me. | 그래, 아주 저딴 걸 내 몸 안에 넣고 싶기도 하겠다. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/D3DA106E/A506E832/DC593E42/0`<br> · MM02 01 Alien Portals Start 01 · voice/3EC50680, voice/6E001771 | Shit, now Zin are dropping in from the sky!  That's fucking cheating. | 젠장, 이젠 하늘에서 진 놈들이 떨어지네! 완전 반칙이잖아, 씨발. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/D3DA106E/A506E832/DC593E42/1`<br> · MM02 01 Alien Portals Start 01 · voice/3EC50680, voice/6E001771 | Shit, now Zin are dropping in from the sky!  That's fucking cheating. | 젠장, 이젠 하늘에서 진 놈들이 떨어지네! 완전 반칙이잖아, 씨발. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/D3DA106C/A506E832/DC593E40/0`<br> · MM02 01 Alien Portals Start 03 · voice/7AB4CD8F, voice/4E13D034 | Good. | 좋았어. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/D3DA106C/A506E832/DC593E40/1`<br> · MM02 01 Alien Portals Start 03 · voice/7AB4CD8F, voice/4E13D034 | Good. | 좋았어. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/34F63448/A506E832/9E14AB4C/0`<br> · MM02 01 Arrive At Planet Zin 01 | God I hate what he did to Planet Saints. | 세상에, 플래닛 세인츠를 저 꼬라지로 만든 거 진짜 열받네. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/34F63448/A506E832/9E14AB4C/1`<br> · MM02 01 Arrive At Planet Zin 01 | God I hate what he did to Planet Saints. | 세상에, 플래닛 세인츠를 저 꼬라지로 만든 거 진짜 열받네. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/D954537D/A506E832/ABAF89E1/0`<br> · MM02 01 Caught Golden CID 01 · voice/342454C0, voice/DF21C383 | Come here you little bastard. | 이리 와, 이 조그만 개자식아. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/D954537D/A506E832/ABAF89E1/1`<br> · MM02 01 Caught Golden CID 01 · voice/342454C0, voice/DF21C383 | Come here you little bastard. | 이리 와, 이 조그만 개자식아. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/272D361D/A506E832/24E29BC1/0`<br> · MM02 01 Cops Arrive 01 | Done -- what the fuck is this shit? | 끝났-- 씨발, 이게 뭐야? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/272D361D/A506E832/24E29BC1/1`<br> · MM02 01 Cops Arrive 01 | Done -- what the fuck is this shit? | 끝났-- 씨발, 이게 뭐야? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/272D361F/A506E832/24E29BC3/0`<br> · MM02 01 Cops Arrive 03 · voice/5583E87D, voice/F73AD189 | This gonna happen every time? | 앞으로 매번 이럴 거야? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/272D361F/A506E832/24E29BC3/1`<br> · MM02 01 Cops Arrive 03 · voice/5583E87D, voice/F73AD189 | This gonna happen every time? | 앞으로 매번 이럴 거야? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/272D3619/A506E832/24E29BC5/0`<br> · MM02 01 Cops Arrive 05 · voice/EAA30005, voice/A37E6167 | Good.  Shouldn't I be running, though? | 다행이네. 근데 나 도망쳐야 하는 거 아냐? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/272D3619/A506E832/24E29BC5/1`<br> · MM02 01 Cops Arrive 05 · voice/EAA30005, voice/A37E6167 | Good.  Shouldn't I be running, though? | 다행이네. 근데 나 도망쳐야 하는 거 아냐? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/272D361B/A506E832/24E29BC7/0`<br> · MM02 01 Cops Arrive 07 · voice/CB16A35E | Oh sure, let me get shot at for you. | 아 그래, 네 대신 내가 총알받이 노릇 해줄게. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/272D361B/A506E832/24E29BC7/1`<br> · MM02 01 Cops Arrive 07 · voice/CB16A35E | Oh sure, let me get shot at for you. | 아 그래, 네 대신 내가 총알받이 노릇 해줄게. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/4A2F890E/A506E832/0A0EC732/0`<br> · MM02 01 Cops Transform 01 · voice/BE29F758, voice/8D3B9734 | Whoa, did you see that, Kinzie? | 어, 방금 저거 봤어, 킨지? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/4A2F890E/A506E832/0A0EC732/1`<br> · MM02 01 Cops Transform 01 · voice/BE29F758, voice/8D3B9734 | Whoa, did you see that, Kinzie? | 어, 방금 저거 봤어, 킨지? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/4A2F890C/A506E832/0A0EC730/0`<br> · MM02 01 Cops Transform 03 · voice/3BD9B3CA, voice/F6DB859B | The cops just transformed into Zin. | 경찰들이 방금 진으로 변신했어. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/4A2F890C/A506E832/0A0EC730/1`<br> · MM02 01 Cops Transform 03 · voice/3BD9B3CA, voice/F6DB859B | The cops just transformed into Zin. | 경찰들이 방금 진으로 변신했어. | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/D0D5E60A/A506E832/98CAC4A6/0`<br> · MM02 01 Golden CID Appears 02 · voice/BA540551, voice/C307327D, voice/B2586A29 | Yeah, so? | 그래, 그래서? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/D0D5E60A/A506E832/98CAC4A6/1`<br> · MM02 01 Golden CID Appears 02 · voice/BA540551, voice/C307327D, voice/B2586A29 | Yeah, so? | 그래, 그래서? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/D0D5E60C/A506E832/98CAC4A0/0`<br> · MM02 01 Golden CID Appears 04 · voice/024208F4, voice/8F4B5714 | Catch the golden orb?  Do I get points for that? | 황금 구슬을 잡으라고? 잡으면 점수라도 줘? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/D0D5E60C/A506E832/98CAC4A0/1`<br> · MM02 01 Golden CID Appears 04 · voice/024208F4, voice/8F4B5714 | Catch the golden orb?  Do I get points for that? | 황금 구슬을 잡으라고? 잡으면 점수라도 줘? | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/74A677AC/A506E832/FBD0A3D0/0`<br> · MM02 01 Golden CID Destroyed 01 · voice/880C80F4, voice/5C9367DA | Kinzie, it worked! | 킨지, 먹혔어! | 구어체 교정 |
+| `voices.vpp_pc/voc_player_a_media.bnk_pc/74A677AC/A506E832/FBD0A3D0/1`<br> · MM02 01 Golden CID Destroyed 01 · voice/880C80F4, voice/5C9367DA | Kinzie, it worked! | 킨지, 먹혔어! | 구어체 교정 |
