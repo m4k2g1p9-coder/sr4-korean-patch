@@ -2,7 +2,7 @@
 
 Steam판 **Saints Row IV: Re-Elected**의 메뉴·UI·대사 자막을 한국어로 바꾸는 비공식 팬 패치입니다.
 
-**[⬇ 다운로드 (sr4-korean-patch-v1.0.zip)](https://github.com/m4k2g1p9-coder/sr4-korean-patch/releases/latest/download/sr4-korean-patch-v1.0.zip)**
+**[⬇ 다운로드 (sr4-korean-patch-v1.1.zip)](https://github.com/m4k2g1p9-coder/sr4-korean-patch/releases/latest/download/sr4-korean-patch-v1.1.zip)**
 
 이 저장소에는 **번역문과 패치 빌더만** 들어 있습니다. 게임 데이터(폰트, 음성 등)는 들어 있지 않으며,
 설치할 때 **자신이 가진 게임 파일**을 읽어서 패치 파일을 만들어 냅니다. 정품 게임이 설치되어 있어야 합니다.
@@ -26,7 +26,15 @@ powershell -ExecutionPolicy Bypass -File install.ps1 -Game "D:\SteamLibrary\stea
 - 바탕화면의 `Saints Row IV (Korean)` 바로가기, 또는
 - 게임 폴더의 `play_korean.bat`
 
-Steam이 켜져 있어야 합니다. Steam에서 평소처럼 실행하면 영어로 나옵니다.
+Steam이 꺼져 있으면 자동으로 켜고, 로그인될 때까지 기다렸다가 게임을 실행합니다. Steam에서 평소처럼 실행하면 영어로 나옵니다.
+
+## "용량이 부족하여 저장할 수 없습니다"가 뜰 때
+
+v1.0의 문제로, v1.1에서 수정했습니다. 디스크 용량과는 상관이 없습니다.
+v1.0의 바로가기는 게임을 Steam과 연결하지 않은 채 실행해서, Steam 클라우드에 저장하는 세이브가 실패했습니다.
+
+- v1.1을 받아 `install.bat`을 다시 실행하고, 새로 생긴 바로가기로 실행하세요. 먼저 제거할 필요는 없습니다.
+- 다시 설치하지 않으려면 게임 폴더(`sr_hv.exe`가 있는 곳)에 `steam_appid.txt` 파일을 만들고 `206420`만 적어 저장하세요. Steam을 켠 상태에서 실행해야 합니다.
 
 ## 제거
 

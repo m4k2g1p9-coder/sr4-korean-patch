@@ -36,13 +36,45 @@ foreach ($n in $old) { $p = Join-Path $Game $n; if (Test-Path $p) { Remove-Item 
 foreach ($f in $files) { Move-Item $f.FullName (Join-Path $Game $f.Name) -Force }
 Remove-Item $build -Recurse -Force
 
-[IO.File]::WriteAllText((Join-Path $Game 'play_korean.bat'), "@echo off`r`nstart `"`" `"%~dp0sr_hv.exe`" -localize_language JP`r`n", [Text.Encoding]::ASCII)
+# The game saves through Steam Cloud. Started outside the Steam client it cannot connect to Steam unless it knows its app id,
+# and then every save fails with "not enough space". steam_appid.txt provides the id; the launcher makes sure Steam is running.
+$extra = @('play_korean.bat')
+$appId = Join-Path $Game 'steam_appid.txt'
+if (-not (Test-Path $appId)) { [IO.File]::WriteAllText($appId, '206420', [Text.Encoding]::ASCII); $extra += 'steam_appid.txt' }
+$bat = @"
+@echo off
+cd /d "%~dp0"
+set SteamAppId=206420
+set SteamGameId=206420
+set SYS=%SystemRoot%\System32
+set TRIES=0
+"%SYS%\tasklist.exe" /FI "IMAGENAME eq steam.exe" 2>nul | "%SYS%\find.exe" /I "steam.exe" >nul
+if errorlevel 1 start "" steam://open/main
+:wait
+"%SYS%\tasklist.exe" /FI "IMAGENAME eq steam.exe" 2>nul | "%SYS%\find.exe" /I "steam.exe" >nul
+if errorlevel 1 goto notyet
+"%SYS%\reg.exe" query "HKCU\Software\Valve\Steam\ActiveProcess" /v ActiveUser 2>nul | "%SYS%\findstr.exe" /R /C:"0x[1-9a-f]" >nul
+if not errorlevel 1 goto play
+:notyet
+set /a TRIES+=1
+if %TRIES% GEQ 60 goto nosteam
+"%SYS%\ping.exe" -n 3 127.0.0.1 >nul
+goto wait
+:play
+start "" "%~dp0sr_hv.exe" -localize_language JP
+exit /b 0
+:nosteam
+start "Saints Row IV" cmd /k echo Steam is not logged in, so the game could not save. Log in to Steam and try again.
+exit /b 1
+"@
+[IO.File]::WriteAllText((Join-Path $Game 'play_korean.bat'), (($bat -replace "`r`n", "`n") -replace "`n", "`r`n") + "`r`n", [Text.Encoding]::ASCII)
 Copy-Item "$PSScriptRoot\uninstall.ps1" (Join-Path $Game 'korean_patch_uninstall.ps1') -Force
-[IO.File]::WriteAllLines($manifestPath, [string[]](@($files | ForEach-Object Name) + 'play_korean.bat'))
+[IO.File]::WriteAllLines($manifestPath, [string[]](@($files | ForEach-Object Name) + $extra))
 
 if (-not $NoShortcut) {
   $ws = New-Object -ComObject WScript.Shell
   $lnk = $ws.CreateShortcut((Join-Path ([Environment]::GetFolderPath('Desktop')) 'Saints Row IV (Korean).lnk'))
-  $lnk.TargetPath = Join-Path $Game 'sr_hv.exe'; $lnk.Arguments = '-localize_language JP'; $lnk.WorkingDirectory = $Game; $lnk.Save()
+  $lnk.TargetPath = Join-Path $Game 'play_korean.bat'; $lnk.Arguments = ''; $lnk.WorkingDirectory = $Game
+  $lnk.IconLocation = (Join-Path $Game 'sr_hv.exe') + ',0'; $lnk.WindowStyle = 7; $lnk.Save()
 }
 "설치 완료: 파일 $($files.Count)개. 바탕화면의 'Saints Row IV (Korean)' 바로가기나 게임 폴더의 play_korean.bat 으로 실행하세요."
