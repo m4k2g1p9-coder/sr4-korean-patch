@@ -61,7 +61,11 @@ if %TRIES% GEQ 60 goto nosteam
 "%SYS%\ping.exe" -n 3 127.0.0.1 >nul
 goto wait
 :play
-start "" "%~dp0sr_hv.exe" -localize_language JP
+rem The game shows its logo videos in a titled window before going fullscreen. When the saved setting is fullscreen, ask for it from the start.
+set FS=
+"%SYS%\findstr.exe" /I /R /C:"^ *Fullscreen *= *true" "%~dp0display.ini" >nul 2>nul
+if not errorlevel 1 set FS=-fullscreen
+start "" "%~dp0sr_hv.exe" -localize_language JP %FS%
 exit /b 0
 :nosteam
 start "Saints Row IV" cmd /k echo Steam is not logged in, so the game could not save. Log in to Steam and try again.

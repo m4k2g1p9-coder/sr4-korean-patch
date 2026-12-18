@@ -2,7 +2,7 @@
 
 Steam판 **Saints Row IV: Re-Elected**의 메뉴·UI·대사 자막을 한국어로 바꾸는 비공식 팬 패치입니다.
 
-**[⬇ 다운로드 (sr4-korean-patch-v1.1.zip)](https://github.com/m4k2g1p9-coder/sr4-korean-patch/releases/latest/download/sr4-korean-patch-v1.1.zip)**
+**[⬇ 다운로드 (sr4-korean-patch-v1.2.zip)](https://github.com/m4k2g1p9-coder/sr4-korean-patch/releases/latest/download/sr4-korean-patch-v1.2.zip)**
 
 이 저장소에는 **번역문과 패치 빌더만** 들어 있습니다. 게임 데이터(폰트, 음성 등)는 들어 있지 않으며,
 설치할 때 **자신이 가진 게임 파일**을 읽어서 패치 파일을 만들어 냅니다. 정품 게임이 설치되어 있어야 합니다.
@@ -36,9 +36,10 @@ Steam이 꺼져 있으면 자동으로 켜고, 로그인될 때까지 기다렸�
 2. 맨 아래 "실행 옵션" 칸에 아래 값을 그대로 넣습니다.
 
 ```
--localize_language JP
+-localize_language JP -fullscreen
 ```
 
+- `-fullscreen`은 처음부터 전체 화면으로 띄웁니다. 빼면 로고 영상 동안 창 제목 줄이 보이고 화면 위쪽이 살짝 잘립니다. 게임을 창 모드로 하는 분은 빼세요.
 - 영어 원본으로 하고 싶을 때는 이 값을 지우면 됩니다.
 - 패치를 제거한 뒤에도 값이 남아 있으면 게임이 일본어로 나옵니다. 제거할 때 이 값도 지우세요.
 - Steam 버튼으로 처음 켤 때는 Epic 온라인 서비스 준비 때문에 1~2분 늦게 뜰 수 있습니다.
@@ -61,6 +62,11 @@ Steam과 게임의 실행 권한이 서로 다르면 연결되지 않아 저장�
 4. `Saints Row IV (Korean)` 바로가기로 게임을 실행합니다. 이 바로가기도 관리자 권한으로 실행하지 마세요.
 
 그래도 안 되면 게임을 가진 Steam 계정으로 로그인되어 있는지 확인하세요.
+
+## 화면 위쪽에 창 제목 줄이 보이고 살짝 잘릴 때
+
+게임은 로고 영상 동안 창 모드로 뜨고, 메뉴에 들어가야 전체 화면으로 바뀝니다. 한글 패치와 상관없는 게임 자체 동작입니다.
+v1.2의 바로가기는 게임 설정이 전체 화면이면 처음부터 전체 화면으로 띄웁니다. v1.1 이하라면 `install.bat`을 다시 실행하세요.
 
 ## 제거
 
