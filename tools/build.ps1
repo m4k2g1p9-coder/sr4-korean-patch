@@ -17,7 +17,7 @@ function Split-Row([string]$line) {
   for ($k = 1; $k -le 4; $k++) { $s = $p[$k]; if ($s.StartsWith(' ')) { $s = $s.Substring(1) }; if ($s.EndsWith(' ')) { $s = $s.Substring(0, $s.Length - 1) }; $c += , $s }
   return , $c
 }
-if (Test-Path $PatchDir) { Remove-Item $PatchDir -Recurse -Force }
+if (Test-Path -LiteralPath $PatchDir) { Remove-Item -LiteralPath $PatchDir -Recurse -Force }
 New-Item -ItemType Directory $PatchDir | Out-Null
 $misc = [SrPack]::Open("$CACHE\misc.vpp_pc")
 function Get-Entry([string]$n) { [byte[]]$b = $misc.Read($misc.Find($n)); return , $b }
@@ -32,7 +32,7 @@ function ConvertFrom-Cell([string]$s) {
 
 # 1) Korean rows from 교정본 string tables
 $ko = @{}
-Get-ChildItem (Join-Path $DST '01_영어_문자열표') -File -Filter *.md | Where-Object { $_.Name -notmatch '전체' } | ForEach-Object {
+Get-ChildItem -LiteralPath (Join-Path $DST '01_영어_문자열표') -File -Filter *.md | Where-Object { $_.Name -notmatch '전체' } | ForEach-Object {
   foreach ($l in (Read-Lines $_.FullName)) {
     if (-not (Test-DataRow $l)) { continue }
     $c = Split-Row $l
@@ -71,7 +71,7 @@ foreach ($e in ($misc.Entries | Where-Object { $_.Name -match '_us\.le_strings$'
 
 # 1b) voice-bank subtitle rows
 $voice = @{}
-Get-ChildItem (Join-Path $DST '02_음성뱅크') -File -Filter *.md | Where-Object { $_.Name -notmatch '전체' } | ForEach-Object {
+Get-ChildItem -LiteralPath (Join-Path $DST '02_음성뱅크') -File -Filter *.md | Where-Object { $_.Name -notmatch '전체' } | ForEach-Object {
   foreach ($l in (Read-Lines $_.FullName)) {
     if (-not (Test-DataRow $l)) { continue }
     $c = Split-Row $l
@@ -170,4 +170,4 @@ foreach ($pk in ($voice.Keys | ForEach-Object { $_.Split('/')[0] } | Sort-Object
   $p.Dispose()
 }
 "voice: banks=$($tot.banks) patched=$($tot.patched) noRoom=$($tot.noroom) droppedOtherLang=$($tot.dropped) MB=$([int]($tot.bytes/1MB)) unencodable=$($still.Count)"
-Get-ChildItem $PatchDir | Measure-Object Length -Sum | ForEach-Object { "files=$($_.Count) bytes=$($_.Sum)" }
+Get-ChildItem -LiteralPath $PatchDir | Measure-Object Length -Sum | ForEach-Object { "files=$($_.Count) bytes=$($_.Sum)" }

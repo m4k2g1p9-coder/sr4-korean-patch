@@ -1,8 +1,10 @@
 # Saints Row IV: Re-Elected 한국어 패치 (비공식)
 
-Steam판 **Saints Row IV: Re-Elected**의 메뉴·UI·대사 자막을 한국어로 바꾸는 비공식 팬 패치입니다.
+Steam판 **Saints Row IV: Re-Elected**의 메뉴·UI·대사 자막을 한국어로 바꾸는 비공식 팬 패치입니다. 버전 v1.21.
 
-**[⬇ 다운로드 (sr4-korean-patch-v1.2.zip)](https://github.com/m4k2g1p9-coder/sr4-korean-patch/releases/latest/download/sr4-korean-patch-v1.2.zip)**
+에픽게임즈판과 GOG판 등은 설치는 되도록 했지만 실제 게임에서 확인하지 못했습니다.
+
+**[⬇ 다운로드 (sr4-korean-patch-v1.21.zip)](https://github.com/m4k2g1p9-coder/sr4-korean-patch/releases/latest/download/sr4-korean-patch-v1.21.zip)**
 
 이 저장소에는 **번역문과 패치 빌더만** 들어 있습니다. 게임 데이터(폰트, 음성 등)는 들어 있지 않으며,
 설치할 때 **자신이 가진 게임 파일**을 읽어서 패치 파일을 만들어 냅니다. 정품 게임이 설치되어 있어야 합니다.
@@ -13,7 +15,7 @@ Steam판 **Saints Row IV: Re-Elected**의 메뉴·UI·대사 자막을 한국어
 2. 게임을 끈 상태에서 `install.bat`을 실행합니다.
 3. 몇 분 기다리면 설치가 끝납니다. 게임 폴더에 약 630MB의 파일이 추가됩니다.
 
-게임 폴더를 자동으로 찾지 못하면 PowerShell에서 직접 지정하세요.
+게임 폴더는 Steam, 에픽게임즈 순서로 자동으로 찾습니다. 게임 폴더를 자동으로 찾지 못하면 폴더를 고르는 창이 뜹니다. `sr_hv.exe`가 있는 폴더를 고르세요. 자동으로 찾은 것과 다른 폴더에 설치하려면 그 게임 폴더를 `install.bat` 위에 끌어다 놓으세요(제거는 `uninstall.bat`). PowerShell에서 직접 지정할 수도 있습니다.
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File install.ps1 -Game "D:\SteamLibrary\steamapps\common\Saints Row IV"
@@ -43,6 +45,31 @@ Steam이 꺼져 있으면 자동으로 켜고, 로그인될 때까지 기다렸�
 - 영어 원본으로 하고 싶을 때는 이 값을 지우면 됩니다.
 - 패치를 제거한 뒤에도 값이 남아 있으면 게임이 일본어로 나옵니다. 제거할 때 이 값도 지우세요.
 - Steam 버튼으로 처음 켤 때는 Epic 온라인 서비스 준비 때문에 1~2분 늦게 뜰 수 있습니다.
+
+### 에픽게임즈판에서 한국어로 실행하기 (실제 게임 미확인)
+
+에픽게임즈판은 설치는 되도록 했지만 실제 게임에서 확인하지 못했습니다. 설치 방법은 같고, 바탕화면 바로가기 대신 런처에 실행 옵션을 넣어 켭니다.
+
+1. 에픽게임즈 런처 라이브러리에서 Saints Row IV의 점 세 개(...) → 관리 → 실행 옵션을 켭니다. 이 항목이 없으면 런처 설정 → Saints Row IV → 추가 명령줄 인수를 엽니다.
+2. `-localize_language JP -fullscreen`을 넣고, 런처에서 평소처럼 실행합니다.
+
+영어로 하고 싶거나 패치를 제거할 때는 이 값을 지우세요.
+
+### GOG 등 그 밖의 판에서 한국어로 실행하기 (실제 게임 미확인)
+
+GOG판처럼 Steam도 에픽게임즈도 아닌 폴더는 설치는 되도록 했지만 실제 게임에서 확인하지 못했습니다.
+폴더를 고르는 창에서 `sr_hv.exe`가 있는 폴더를 고르면, Steam 관련 파일 없이 바탕화면의 `Saints Row IV (Korean)` 바로가기와 `play_korean.bat`을 만듭니다. 둘 다 게임을 `-localize_language JP -fullscreen`으로 바로 실행합니다.
+
+Steam판은 `steamapps\common` 아래에 있어야 Steam판으로 인식합니다. 다른 곳에 복사한 Steam판은 그 밖의 판으로 설치되어 저장이 되지 않을 수 있습니다.
+
+## 변경 내용
+
+### v1.21
+
+- Steam 폴더를 찾지 못하면 설치가 멈추던 문제를 고쳤습니다. Steam, 에픽게임즈 순서로 찾고, 둘 다 없으면 폴더를 고르는 창이 뜹니다.
+- 에픽게임즈판, GOG 등 그 밖의 판도 설치되도록 했습니다. 다만 실제 게임에서 확인하지 못했습니다.
+- 연결이 끊긴 드라이브가 Steam 라이브러리에 남아 있거나, 경로에 한글 또는 대괄호([ ])가 있을 때 찾기와 설치가 실패하던 문제를 고쳤습니다.
+- 번역 내용은 v1.2와 같습니다.
 
 ## "용량이 부족하여 저장할 수 없습니다"가 뜰 때
 
@@ -90,6 +117,7 @@ v1.2의 바로가기는 게임 설정이 전체 화면이면 처음부터 전체
 | `translation/02_음성뱅크` | 음성 대사 자막 번역 |
 | `translation/용어_말투_기준.md` | 고유명사 표기와 말투 기준 |
 | `tools/build.ps1` | 패치 빌더 (게임 파일을 읽어 패치 파일 생성) |
+| `tools/find_game.ps1` | Steam·에픽게임즈 설치 폴더 찾기 |
 | `tools/*.cs` | 팩파일·문자열표·폰트·음성뱅크 처리 코드 |
 | `install.ps1`, `uninstall.ps1` | 설치·제거 |
 
